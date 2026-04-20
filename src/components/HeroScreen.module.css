@@ -5,6 +5,7 @@
     padding-top: 5%;
     background: url(../../public/images/bgs/transparent_bg.png) no-repeat;
     background-size: cover;
+    margin-bottom: 100px;
 }
 
 .heroScreen {
@@ -12,6 +13,7 @@
     height: 100%;
     display: flex;
     align-items: center;
+    justify-content: center;
     margin: 0 auto;
     background: url(../../public/images/bgs/heroScreenBG.png) no-repeat;
     background-size: cover;
@@ -20,6 +22,19 @@
 .heroGreeting {
     width: 50%;
     margin: 0 auto;
-    background: #4b1a1d74;
-    border: 1px solid black;
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    background: #4b1a1dad;
+}
+
+.heroGreeting img {
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.heroGreeting h1 {
+    color: #D4C4A8;
 }

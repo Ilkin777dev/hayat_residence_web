@@ -13,8 +13,3 @@ body {
 .mainPageWrapper {
   border: 1px dotted black;
 }
-
-.testSec {
-  height: 100vh;
-  border: 1px solid red;
-}

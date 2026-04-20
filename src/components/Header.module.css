@@ -1,3 +1,12 @@
+@keyframes fill-bg {
+  /* Мы используем 'to', чтобы анимация плавно шла к финальному состоянию */
+  to {
+    background-color: rgba(18, 18, 18, 0.9);
+    backdrop-filter: blur(10px);
+    padding-top: 5px; /* Бонус: можно чуть уменьшить отступ при скролле */
+  }
+}
+
 .headerWrapper {
     position: fixed;
     width: 100%;
@@ -5,7 +14,17 @@
     left: 0;
     z-index: 10;
     padding-top: 10px;
-    /* border: 1px dotted red; */
+    
+    /* Убедись, что имя совпадает с @keyframes ниже */
+    animation: fill-bg linear forwards;
+    
+    /* Привязка к скроллу */
+    animation-timeline: scroll();
+    
+    /* Диапазон: за 200px скролла анимация дойдет до конца и зафиксируется */
+    animation-range: 0px 200px;
+    
+    /* Убираем обычный transition, так как анимация теперь управляется скроллом напрямую */
 }
 
 .innerHeader {

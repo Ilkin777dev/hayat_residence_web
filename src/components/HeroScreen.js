@@ -7,11 +7,14 @@ export default function HeroScreen() {
             <div className={styles.heroScreen}>
                 <div className={styles.heroGreeting}>
                     <Image 
-                        src="/images/header_logo.png"
+                        src="/images/logo.png"
                         alt="Hayat Residence logo"
-                        width={30}
-                        height={56}
+                        width={180}
+                        height={139}
                     />
+                    <h1>
+                        ИДЕАЛЬНОЕ МЕСТО ДЛЯ ПРОЖИВАНИЯ В КАСПИЙСКЕ
+                    </h1>
                 </div>
             </div>
         </div>
