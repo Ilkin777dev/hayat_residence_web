@@ -1,0 +1,25 @@
+.heroWrapper {
+    width: 100%;
+    height: 100vh;
+    margin: 0 auto;
+    padding-top: 5%;
+    background: url(../../public/images/bgs/transparent_bg.png) no-repeat;
+    background-size: cover;
+}
+
+.heroScreen {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    background: url(../../public/images/bgs/heroScreenBG.png) no-repeat;
+    background-size: cover;
+}
+
+.heroGreeting {
+    width: 50%;
+    margin: 0 auto;
+    background: #4b1a1d74;
+    border: 1px solid black;
+}

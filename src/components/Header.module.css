@@ -1,0 +1,59 @@
+.headerWrapper {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    padding-top: 10px;
+    /* border: 1px dotted red; */
+}
+
+.innerHeader {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    /* border: 1px dotted black; */
+}
+
+.headerLeftSide {
+    width: 30%;
+    /* border: 1px dotted black; */
+}
+
+.headerRightSide {
+    width: 70%;
+    /* border: 1px dotted lime; */
+}
+
+.navLinks {
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.navLinks li {
+    display: inline-block;
+    list-style: none;
+}
+
+.navLinks li:not(:last-child) {
+    margin-right: 20px;
+}
+
+.navLinks li a {
+    font-size: 1vw;
+    color: #ADADAD;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-bottom 0.3s ease, color 0.3s ease;
+}
+
+.navLinks li a:hover {
+    border-bottom: 1px solid #ADADAD;
+}
+
+.boldText {
+    font-family: var(--gotham-font);
+    font-weight: 700;
+}
