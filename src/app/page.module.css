@@ -1,3 +1,7 @@
+.aboutSectionWrapper {
+  margin-bottom: 100px;
+}
+
 .aboutSection {
   width: 100%;
   margin: 0 auto;
@@ -12,6 +16,12 @@
   position: relative;
 }
 
+.aboutSectionLeft img {
+  width: 30%;
+  top: 250;
+  left: 0;
+}
+
 .aboutSectionRight {
   width: 50%;
 }
@@ -19,4 +29,97 @@
 .aboutSectionRight img {
   width: 100%;
   display: block;
+}
+
+/* Main Carousel */
+
+.mainCarousel {
+  position: relative;
+  margin-bottom: 100px;
+}
+
+.mainCarousel img {
+  width: 15%;
+  bottom: 0;
+  right: 0;
+}
+
+/* Map Styles */
+
+.mapSelection {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+}
+
+.mapLeftSide {
+  width: 50%;
+  background: url(../../public/images/bgs/transparent_bg.png) no-repeat;
+  background-size: cover;
+  padding: 40px 5%;
+  position: relative;
+}
+
+.mapLeftSide img {
+  width: 20%;
+  position: absolute;
+}
+
+.mapRightSide {
+  width: 50%;
+}
+
+.mapRightSide iframe {
+  display: block;
+}
+
+/* Advantages Style */
+
+.advantagesSectionWrapper {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+.advantagesSectionWrapper img {
+  width: 20%;
+  top: 0;
+  right: 0;
+}
+
+.advantagesUpperSection {
+  display: flex;
+  justify-content: space-between;
+}
+
+.advUpperLeft {
+  width: 50%;
+}
+
+.advUpperLeft img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.advUpperRight {
+  width: 45%;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Adv Lower */
+
+.advLowerSection {
+  padding-top: 100px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background: url(../../public/images/bgs/advBg.png) no-repeat;
+  background-size: cover;
+}
+
+.advLower {
+  width: 40%;
+  margin: 0 auto;
 }

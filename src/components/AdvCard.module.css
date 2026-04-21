@@ -1,0 +1,15 @@
+.advCardWrapper {
+    margin-bottom: 60px;
+    padding: 20px;
+    border: 2px solid #D4C4A8;
+}
+
+.advCard h2 {
+    color: #D4C4A8;
+    margin-bottom: 30px;
+}
+
+.advCard p {
+    color: #ADADAD;
+    letter-spacing: 10%;
+}

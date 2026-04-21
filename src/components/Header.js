@@ -24,9 +24,7 @@ export default function Header() {
                         <li><a href="#">Недвиживость</a></li>
                         <li><a href="#">Партнёры</a></li>
                         <li><a href="#" className={`${styles.boldText}`}>+7 (928) 210-00-00</a></li>
-                        <li>
-                            <OutlinedButton />
-                        </li>
+                        <OutlinedButton link="https://google.com">Онлайн консультация</OutlinedButton>
                     </ul>
                 </div>
             </div>

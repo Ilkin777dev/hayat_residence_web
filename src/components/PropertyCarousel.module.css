@@ -1,0 +1,70 @@
+.container {
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  /* background-color: #4A1D1D; Тот самый бордовый фон */
+}
+
+.viewport {
+  position: relative;
+  overflow: hidden;
+}
+
+.container_flex {
+  display: flex;
+  user-select: none;
+}
+
+.slide {
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 10;
+}
+
+/* Кнопки навигации */
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 80px;
+  background-color: #4b1a1d9e;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.navButton:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* Индикаторы (точки) */
+.dotsContainer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 15px;
+  padding-right: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid white;
+  background-color: transparent;
+  transition: all 0.3s;
+}
+
+.dotActive {
+  background-color: #D4AF37; /* Золотой цвет для активной точки */
+  border-color: #D4AF37;
+}

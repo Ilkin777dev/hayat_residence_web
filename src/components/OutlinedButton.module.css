@@ -1,12 +1,13 @@
-.buttonWrapper {
+.OutlinedButton {
     padding: 15px;
     color: #D4C4A8;
     background: none;
     border: 2px solid #D4C4A8;
+    text-decoration: none;
     transition: all 0.3s ease 0s;
 }
 
-.buttonWrapper:hover {
+.OutlinedButton:hover {
     cursor: pointer;
     color: #4B1A1D;
     background: #D4C4A8;

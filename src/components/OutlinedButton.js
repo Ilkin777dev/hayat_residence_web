@@ -1,11 +1,16 @@
 import styles from "./OutlinedButton.module.css"
+import Link from "next/link";
 
-export default function OutlinedButton() {
+export default function OutlinedButton({children, link}) {
     return(
-        <a href="#">
-            <button className={`${styles.buttonWrapper}`}>
-                Онлайн консультация
-            </button>
-        </a>
+        <Link 
+        href={link} 
+        className={styles.OutlinedButton}
+        // Если ссылка начинается с http, открываем в новом окне
+          target={link.startsWith('http') ? "_blank" : "_self"}
+          rel="noopener noreferrer"
+        >
+            {children}
+        </Link>
     );
 }
