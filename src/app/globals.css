@@ -249,6 +249,10 @@ body {
     text-align: center;
   }
 
+  .partnerContentLeft img {
+    width: 100%;
+  }
+
   /* Contact Form */
 
   .contactForm {
@@ -293,7 +297,7 @@ body {
   .planDescSection {
     text-align: center;
   }
-  
+
   .planDescTextWrapper {
     justify-content: center;
     text-align: center;
