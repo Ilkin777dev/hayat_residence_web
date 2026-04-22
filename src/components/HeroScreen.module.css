@@ -38,3 +38,9 @@
 .heroGreeting h1 {
     color: #D4C4A8;
 }
+
+@media screen and (max-width: 640px) {
+    .heroGreeting {
+        width: 100%;
+    } 
+}
