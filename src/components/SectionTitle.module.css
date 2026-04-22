@@ -3,3 +3,11 @@
     color: #ADADAD;
     margin-bottom: 60px;
 }
+
+@media screen and (max-width: 1000px) {
+    .secTitle p {
+        font-size: 2vw;
+        color: #ADADAD;
+        margin-bottom: 60px;
+    }
+}

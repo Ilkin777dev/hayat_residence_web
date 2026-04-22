@@ -19,12 +19,12 @@ export default function Header() {
                 </div>
                 <div className={styles.headerRightSide}>
                     <ul className={`${styles.navLinks}`}>
-                        <li><a href="#">Расположение</a></li>
-                        <li><a href="#">Преимущества</a></li>
-                        <li><a href="#">Недвиживость</a></li>
-                        <li><a href="#">Партнёры</a></li>
-                        <li><a href="#" className={`${styles.boldText}`}>+7 (928) 210-00-00</a></li>
-                        <OutlinedButton link="https://google.com">Онлайн консультация</OutlinedButton>
+                        <li><a href="#raspol">Расположение</a></li>
+                        <li><a href="#preim">Преимущества</a></li>
+                        <li><a href="#nedvij">Недвиживость</a></li>
+                        <li><a href="#partner">Партнёры</a></li>
+                        <li><a href="tel:+7 (928) 210-00-00" className={`${styles.boldText}`}>+7 (928) 210-00-00</a></li>
+                        <OutlinedButton link="#conForm">Онлайн консультация</OutlinedButton>
                     </ul>
                 </div>
             </div>

@@ -13,12 +13,14 @@ import AdvCard from "../components/AdvCard";
 import AdvCardPurp from "../components/AdvCardPurp";
 import OutlinedButton from "../components/OutlinedButton";
 import ContactForm from "../components/ContactForm";
+import MobileHeader from "../components/MobileHeader";
 
 export default function Home() {
   return (
     <>
       <div className="mainPageWrapper">
         <Header />
+        <MobileHeader />
         <HeroScreen />
         {/* About Section */}
         <div className={`${styles.aboutSectionWrapper}`}>
@@ -50,7 +52,7 @@ export default function Home() {
         </div>
 
         {/* Map Section */}
-        <div className={`${styles.mapSelectionWrapper}`}>
+        <div className={`${styles.mapSelectionWrapper}`} id="raspol">
           <div className={`${styles.mapSelection}`}>
             <div className={`${styles.mapLeftSide}`}>
               <LocIconBg></LocIconBg>
@@ -84,7 +86,7 @@ export default function Home() {
 
         {/* Advantages Section */}
 
-        <div className={`${styles.advantagesSectionWrapper}`}>
+        <div className={`${styles.advantagesSectionWrapper}`} id="preim">
           <BgSignH></BgSignH>
           <div className={`${styles.advantagesUpperSection}`}>
             <div className={`${styles.advUpperLeft}`}>
@@ -220,7 +222,7 @@ export default function Home() {
 
         {/* Planing Section */}
 
-        <div className="planSectionWrapper">
+        <div className="planSectionWrapper" id="nedvij">
           <div className="planSection">
             <SectionTitle>ПЛАНИРОВКА</SectionTitle>
             <img src="/images/plan.png" alt="" />
@@ -242,13 +244,13 @@ export default function Home() {
                 </ContentText>
               </div>
             </div>
-            <OutlinedButton link="https://google.com">
+            <OutlinedButton link="https://drive.google.com/drive/folders/17RNwQCWOxf2RKMbWnLJuR7VEjR-F33Mt?usp=sharing">
               ПЛАНИРОВКИ В <b>HAYAT RESIDENCE</b>
             </OutlinedButton>
           </div>
         </div>
 
-        <div className="partnerSectionWrapper">
+        <div className="partnerSectionWrapper" id="partner">
           <div className="partnerSection">
             <SectionTitle>ПАРТНЁРЫ</SectionTitle>
             <div className="partnerContentWrapper">
@@ -298,7 +300,7 @@ export default function Home() {
                 </ContentText>
               </div>
             </div>
-            <div className="contactRight">
+            <div className="contactRight" id="conForm">
               <ContactForm></ContactForm>
             </div>
           </div>

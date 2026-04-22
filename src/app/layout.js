@@ -1,5 +1,6 @@
 import localFont from "next/font/local"
 import "./globals.css";
+import "./responsive.css"
 
 const gothamFont = localFont({
   src: [

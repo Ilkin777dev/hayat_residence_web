@@ -123,3 +123,52 @@
   width: 40%;
   margin: 0 auto;
 }
+
+@media screen and (max-width: 1000px) {
+  .aboutSection {
+    flex-direction: column-reverse;
+  }
+
+  .aboutSectionLeft {
+    width: 100%;
+    text-align: center;
+  }
+
+  .aboutSectionLeft h2 {
+    font-size: 4vw;
+  }
+
+  .aboutSectionRight {
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+  }
+
+  /* Map Responsive */
+
+  .mapSelection {
+    flex-direction: column-reverse;
+  }
+
+  .mapLeftSide {
+    width: 100%;
+    text-align: center;
+  }
+
+  .mapRightSide {
+    width: 100%;
+    height: 500px;
+  }
+
+  /* Advantages Wrapper */
+
+  .advantagesUpperSection {
+    flex-direction: column;
+  }
+
+  .advUpperLeft {
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 100px;
+  }
+}

@@ -76,3 +76,9 @@
     font-family: var(--gotham-font);
     font-weight: 700;
 }
+
+@media screen and (max-width: 1000px) {
+    .headerWrapper {
+        display: none;
+    }
+}

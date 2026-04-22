@@ -5,3 +5,9 @@
     line-height: 50px;
     margin-bottom: 60px;
 }
+
+@media screen and (max-width: 1000px) {
+    .TextTitleBig {
+        font-size: 4vw;
+    }
+}
