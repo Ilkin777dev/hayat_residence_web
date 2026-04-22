@@ -6,6 +6,7 @@
 }
 
 .advCard h2 {
+    font-size: 2vw;
     color: #D4C4A8;
     margin-bottom: 30px;
 }
@@ -13,4 +14,12 @@
 .advCard p {
     color: #ADADAD;
     letter-spacing: 10%;
+}
+
+@media screen and (max-width: 640px) {
+    .advCard h2 {
+        font-size: 4vw;
+        color: #D4C4A8;
+        margin-bottom: 30px;
+    }
 }
