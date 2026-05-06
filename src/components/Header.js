@@ -23,7 +23,7 @@ export default function Header() {
                         <li><a href="#preim">Преимущества</a></li>
                         <li><a href="#nedvij">Недвиживость</a></li>
                         <li><a href="#partner">Партнёры</a></li>
-                        <li><a href="tel:+7 (928) 210-00-00" className={`${styles.boldText}`}>+7 (928) 210-00-00</a></li>
+                        <li><a href="tel:+7 (967) 400-33-88" className={`${styles.boldText}`}>+7 (967) 400-33-88</a></li>
                         <OutlinedButton link="#conForm">Онлайн консультация</OutlinedButton>
                     </ul>
                 </div>

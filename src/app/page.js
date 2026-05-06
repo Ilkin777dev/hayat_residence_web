@@ -317,7 +317,7 @@ export default function Home() {
               <ul>
                 <li><p>Каспийск, <b>Республика Дагестан</b></p></li>
                 <li><Link href="mailto:support@hayatresidence.ru">support@hayatresidence.ru</Link></li>
-                <li><Link href="tel:+7 (928) 210-00-00">+7 (928) 210-00-00</Link></li>
+                <li><Link href="tel:+7 (967) 400-33-88">+7 (967) 400-33-88</Link></li>
               </ul>
             </div>
           </div>
