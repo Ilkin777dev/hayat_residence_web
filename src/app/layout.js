@@ -19,6 +19,9 @@ const gothamFont = localFont({
 export const metadata = {
   title: "Hayat Residence",
   description: "Hayat Residence",
+  verification: {
+    google: 'o4N20X6LMBvzZ0WVLFGESTJVzKdijIGig0HYgQ1goms',
+  },
 };
 
 export default function RootLayout({ children }) {
