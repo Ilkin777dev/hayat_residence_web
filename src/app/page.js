@@ -315,7 +315,7 @@ export default function Home() {
             </div>
             <div className="footerRight">
               <ul>
-                <li><p>Каспийск, <b>Республика Дагестан</b></p></li>
+                <li><p>Каспийское шоссе 13 а, <b>Республика Дагестан</b></p></li>
                 <li><Link href="mailto:support@hayatresidence.ru">support@hayatresidence.ru</Link></li>
                 <li><Link href="tel:+7 (967) 400-33-88">+7 (967) 400-33-88</Link></li>
               </ul>
