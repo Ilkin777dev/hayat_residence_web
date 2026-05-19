@@ -17,6 +17,15 @@
     margin: 0 auto;
     background: url(../../public/images/bgs/heroScreenBG.png) no-repeat;
     background-size: cover;
+    position: relative;
+    /* border: 1px solid red; */
+}
+
+.heroMediaScreen {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    /* border: 2px solid white; */
 }
 
 .heroGreeting {
@@ -28,6 +37,7 @@
     flex-direction: column;
     text-align: center;
     background: #4b1a1dad;
+    /* border: 2px solid black; */
 }
 
 .heroGreeting img {
