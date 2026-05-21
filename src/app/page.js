@@ -315,14 +315,46 @@ export default function Home() {
             </div>
             <div className="footerRight">
               <ul>
-                <li><p>Каспийское шоссе 13 а, <b>Республика Дагестан</b></p></li>
-                <li><Link href="mailto:support@hayatresidence.ru">support@hayatresidence.ru</Link></li>
-                <li><Link href="tel:+7 (967) 400-33-88">+7 (967) 400-33-88</Link></li>
+                <li>
+                  <p>
+                    Каспийское шоссе 13 а, <b>Республика Дагестан</b>
+                  </p>
+                </li>
+                <li>
+                  <Link href="mailto:support@hayatresidence.ru">
+                    support@hayatresidence.ru
+                  </Link>
+                </li>
+                <li>
+                  <Link href="tel:+7 (967) 400-33-88">+7 (967) 400-33-88</Link>
+                </li>
+                <li>
+                  <a href="https://api.whatsapp.com/send?phone=79674003388">
+                    <Image
+                      src="/images/WhatsApp.png"
+                      alt="Hayat Residence logo"
+                      width={40}
+                      height={40}
+                    />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://max.ru/u/f9LHodD0cOIw3tSOjGZY476iDqGw1Lg1mr35TQh0X7f1c46p14pHtgoSDDQ">
+                    <Image
+                      src="/images/maks.webp"
+                      alt="Hayat Residence logo"
+                      width={35}
+                      height={35}
+                    />
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
           <div className="lowerFooter">
-            <p>©Все права защищены, <b>HAYAT RESIDENCE</b></p>
+            <p>
+              ©Все права защищены, <b>HAYAT RESIDENCE</b>
+            </p>
           </div>
         </div>
       </div>

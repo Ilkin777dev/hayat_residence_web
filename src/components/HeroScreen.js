@@ -17,7 +17,7 @@ export default function HeroScreen() {
                     </h1>
                 </div>
 
-                <div className={styles.heroMediaScreen}>
+                {/* <div className={styles.heroMediaScreen}>
                     <ul>
                         <li>
                             <a href="https://api.whatsapp.com/send?phone=79674003388">
@@ -30,7 +30,7 @@ export default function HeroScreen() {
                             </a>
                             </li>
                         <li>
-                            <a href="#">
+                            <a href="https://max.ru/u/f9LHodD0cOIw3tSOjGZY476iDqGw1Lg1mr35TQh0X7f1c46p14pHtgoSDDQ">
                                 <Image 
                                     src="/images/maks.webp"
                                     alt="Hayat Residence logo"
@@ -40,7 +40,7 @@ export default function HeroScreen() {
                             </a>
                         </li>
                     </ul>
-                </div>
+                </div> */}
             </div>
         </div>
     );

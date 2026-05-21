@@ -33,9 +33,7 @@ export default function MobileHeader() {
                     <li><a href="#nedvij" onClick={handleToggle}>Недвижимость</a></li>
                     <li><a href="#partner" onClick={handleToggle}>Партнёры</a></li>
                     <li>
-                        <a href="tel:+79282100000" className={styles.boldText}>
-                            +7 (928) 210-00-00
-                        </a>
+                        <a href="tel:+7 (967) 400-33-88" className={`${styles.boldText}`}>+7 (967) 400-33-88</a>
                     </li>
                     <br />
                     <OutlinedButton link="#conForm">Онлайн консультация</OutlinedButton>
