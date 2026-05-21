@@ -1,75 +1,39 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import styles from "../components/ContactForm.module.css";
 
 export default function ContactForm() {
-  const handleSubmit = async (e) => {
-    e.preventDefault();
+  const containerRef = useRef(null);
 
-    const formData = new FormData(e.target);
+  useEffect(() => {
+    const script = document.createElement("script");
 
-    try {
-      const response = await fetch(
-        "https://formspree.io/f/xvzdwqgw",
-        {
-          method: "POST",
-          body: formData,
-          headers: {
-            Accept: "application/json",
-          },
-        }
+    script.async = true;
+    script.src =
+      "https://cdn-ru.bitrix24.ru/b36285344/crm/form/loader_39.js";
+    script.setAttribute("data-b24-form", "inline/39/ob44va");
+    script.setAttribute("data-skip-moving", "true");
+
+    document.body.appendChild(script);
+
+    const interval = setInterval(() => {
+      const bitrixForm = document.querySelector(
+        '[data-b24-form="inline/39/ob44va"]'
       );
 
-      if (response.ok) {
-        // Яндекс Метрика
-        window.ym(
-          109300193,
-          "reachGoal",
-          "FORM_SENT"
-        );
-
-        alert("Заявка отправлена!");
-
-        e.target.reset();
+      if (bitrixForm && containerRef.current) {
+        containerRef.current.appendChild(bitrixForm);
+        clearInterval(interval);
       }
-    } catch (error) {
-      console.log(error);
-    }
-  };
+    }, 300);
+
+    return () => clearInterval(interval);
+  }, []);
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="formContainer"
-    >
-      <div className={styles.inputWrapper}>
-        <input
-          className={styles.inputBlock}
-          type="text"
-          name="full_name"
-          placeholder="Ф.И.О . . ."
-          required
-        />
-      </div>
-
-      <div className={styles.inputWrapper}>
-        <input
-          className={styles.inputBlock}
-          type="tel"
-          name="phone"
-          placeholder="Телефон . . ."
-          required
-        />
-      </div>
-
-      <div className={styles.submitButtonWrapper}>
-        <button
-          type="submit"
-          className={styles.submitButton}
-        >
-          Отправить
-        </button>
-      </div>
-    </form>
+    <div className={styles.formContainer}>
+      <div ref={containerRef}></div>
+    </div>
   );
 }
