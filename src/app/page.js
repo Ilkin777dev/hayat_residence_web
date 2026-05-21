@@ -302,6 +302,7 @@ export default function Home() {
             </div>
             <div className="contactRight" id="conForm">
               <ContactForm></ContactForm>
+              
             </div>
           </div>
         </div>

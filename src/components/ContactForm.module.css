@@ -1,35 +1,35 @@
-.inputWrapper {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 40px;
-    /* border: 1px dotted white; */
+.formContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 16px;
+  margin-top: 40px;
+  box-sizing: border-box;
 }
 
-.inputBlock {
-    width: 80%;
-    background: none;
-    outline: none;
-    border: none;
-    cursor: pointer;
-    color: white;
-    padding: 20px 0px 20px 30px;
-    border: 2px solid #D4C4A8;
+/* контейнер Bitrix */
+.formContainer :global(.b24-form-wrapper) {
+  width: 100% !important;
+  max-width: 520px !important;
+  margin: 0 auto !important;
 }
 
-.submitButtonWrapper {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 40px;
-    /* border: 1px dotted white; */
+/* сама форма */
+.formContainer :global(.b24-form) {
+  width: 100% !important;
+  max-width: 520px !important;
 }
 
-.submitButton {
-    width: 80%;
-    background: #D4C4A8;
-    outline: none;
-    border: none;
-    cursor: pointer;
-    color: #4B1A1D;
-    font-weight: 700;
-    padding: 20px 0px 20px 30px;
+/* iframe внутри Bitrix */
+.formContainer :global(iframe) {
+  width: 100% !important;
+  max-width: 520px !important;
+  border: none !important;
+  display: block !important;
+}
+
+/* фикс box model */
+.formContainer :global(*) {
+  box-sizing: border-box;
 }
