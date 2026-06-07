@@ -1,4 +1,6 @@
 .OutlinedButton {
+    position: relative;
+    z-index: 1;
     padding: 15px;
     color: #D4C4A8;
     background: none;

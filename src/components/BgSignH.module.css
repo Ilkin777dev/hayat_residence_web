@@ -1,5 +1,6 @@
 .bgHBig {
     position: absolute;
+    z-index: 0;
 }
 
 @media screen and (max-width: 640px) {

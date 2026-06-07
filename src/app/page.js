@@ -35,6 +35,9 @@ export default function Home() {
                 создан для тех, кто ценит гармонию с природой, высокие стандарты
                 и продуманный комфорт.
               </ContentText>
+              <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
               <BgSignH />
             </div>
             <div className={`${styles.aboutSectionRight}`}>
@@ -69,6 +72,9 @@ export default function Home() {
                 удобств городской жизни. Прекрасные пляжи, новые жилые районы,
                 развлекательные и культурные объекты.
               </ContentText>
+              <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
             </div>
             <div className={`${styles.mapRightSide}`}>
               <iframe
@@ -131,6 +137,9 @@ export default function Home() {
                   предусмотрены отдельные колясочные, удобно расположенные на
                   первых этажах.
                 </ContentText>
+                <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
               </div>
             </div>
             <div className="infoRight">
@@ -154,6 +163,9 @@ export default function Home() {
                   В комплексе предусмотрена специальная зона для выгула собак,
                   где ваши любимцы могут проводить время на свежем воздухе.
                 </ContentText>
+                <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
               </div>
             </div>
           </div>
@@ -171,6 +183,9 @@ export default function Home() {
                   Индивидуальные кладовые помещения позволяют максимально
                   эффективно использовать пространство в квартире.
                 </ContentText>
+                <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
               </div>
             </div>
             <div className="infoRight">
@@ -194,6 +209,9 @@ export default function Home() {
                   В Hayat Residence спорт и традиции гармонично сочетаются.
                   Фитнес-залы и бассейны разделены на мужские и женские секции.
                 </ContentText>
+                <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
               </div>
             </div>
           </div>
@@ -211,6 +229,9 @@ export default function Home() {
                   На территории комплекса предусмотрены комнаты для молитв -
                   отдельно для мужчин и женщин.
                 </ContentText>
+                <OutlinedButton link="#conForm">
+                Узнать цены
+              </OutlinedButton>
               </div>
             </div>
             <div className="infoRight">

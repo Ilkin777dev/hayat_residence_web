@@ -29,7 +29,7 @@ export default function Header() {
           <ul className={styles.navLinks}>
             <li><a href="#raspol">Расположение</a></li>
             <li><a href="#preim">Преимущества</a></li>
-            <li><a href="#nedvij">Недвиживость</a></li>
+            <li><a href="#nedvij">Недвижимость</a></li>
             <li><a href="#partner">Партнёры</a></li>
 
             <li>

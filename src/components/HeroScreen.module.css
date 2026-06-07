@@ -47,6 +47,7 @@
 
 .heroGreeting h1 {
     color: #D4C4A8;
+    margin-bottom: 40px;
 }
 
 @media screen and (max-width: 640px) {

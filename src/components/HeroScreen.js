@@ -1,5 +1,6 @@
 import styles from "./HeroScreen.module.css";
 import Image from "next/image";
+import OutlinedButton from "./OutlinedButton";
 
 export default function HeroScreen() {
     return(
@@ -13,8 +14,13 @@ export default function HeroScreen() {
                         height={139}
                     />
                     <h1>
-                        ИДЕАЛЬНОЕ МЕСТО ДЛЯ ПРОЖИВАНИЯ В КАСПИЙСКЕ
+                        КВАРТИРЫ В КАСПИЙСКЕ В ЖК HAYAT RESIDENCE
                     </h1>
+                    <div className={styles.heroButtonSec}>
+                        <OutlinedButton link="#conForm">
+                            Получить каталог
+                        </OutlinedButton>
+                    </div>
                 </div>
 
                 {/* <div className={styles.heroMediaScreen}>
