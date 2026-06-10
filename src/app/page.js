@@ -14,6 +14,7 @@ import AdvCardPurp from "../components/AdvCardPurp";
 import OutlinedButton from "../components/OutlinedButton";
 import ContactForm from "../components/ContactForm";
 import MobileHeader from "../components/MobileHeader";
+import PlanirovkaSection from "../components/PlanirovkaSection";
 
 export default function Home() {
   return (
@@ -249,6 +250,10 @@ export default function Home() {
             <img src="/images/plan.png" alt="" />
           </div>
         </div>
+
+        {/* Planirovka */}
+
+        <PlanirovkaSection></PlanirovkaSection>
 
         <div className="planDescSectionWrapper">
           <div className="planDescSection">

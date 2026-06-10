@@ -1,0 +1,50 @@
+.carouselWrapper {
+  width: 100%;
+  max-width: 900px;
+  padding-top: 100px;
+  margin: 0 auto;
+}
+
+.slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  /* border-radius: 12px; */
+}
+
+.image {
+  object-fit: cover;
+}
+
+.title {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff; /* поменяй под свой дизайн */
+}
+
+/* Цвет стрелок */
+.carouselWrapper :global(.swiper-button-prev),
+.carouselWrapper :global(.swiper-button-next) {
+  color: #D4C4A8 !important;
+}
+
+/* Цвет обычных точек */
+.carouselWrapper :global(.swiper-pagination-bullet) {
+  background: #D4C4A8 !important;
+  opacity: 0.5;
+}
+
+/* Цвет активной точки */
+.carouselWrapper :global(.swiper-pagination-bullet-active) {
+  background: #D4C4A8 !important;
+  opacity: 1;
+}
